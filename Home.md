@@ -1,13 +1,13 @@
 **Project Description**
 Mapping library to render spatial data
 
-Similar to [Mapnik](http://mapnik.org/)
+Similar to Mapnik
 
 The goal is to offer a configuration to render spatial data
 
 support OGC Standard
 
-using [NetTopologySuite](https://github.com/NetTopologySuite/NetTopologySuite) and [Geoapi.Net](https://github.com/NetTopologySuite/GeoAPI) modified to add a better linear referencing system (LRS) capabilities 
+using NetTopologySuite C# port and Geoapi.Net modified to add a better linear referencing system (LRS) capabilities 
 
 Coded in C#
 rendering using GDIplus
